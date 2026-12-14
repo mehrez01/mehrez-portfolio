@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehrez Abkhoukh — Ingegnere meccanico ed energetico, Engineering for the Food Industry (Parma)</title>
+<meta name="description" content="Mehrez Abkhoukh, ingegnere meccanico ed energetico e studente del Master in Engineering for the Food Industry all'Università di Parma: scambiatori, pastorizzazione, efficienza energetica, manutenzione. Patente B e patente del carrello elevatore. Disponibile da gennaio 2027.">
+<meta property="og:title" content="Mehrez Abkhoukh — Ingegnere meccanico ed energetico, studente del Master in Engineering for the Food Industry">
+<meta property="og:description" content="Thermal processes, energy efficiency and maintenance. Portfolio.">
+<meta property="og:image" content="https://mehrez-ab.netlify.app/assets/hero.jpg">
+<meta property="og:url" content="https://mehrez-ab.netlify.app/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Mehrez Abkhoukh">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mehrez-ab.netlify.app/assets/hero.jpg">
+<meta name="theme-color" content="#070b10">
+<link rel="canonical" href="https://mehrez-ab.netlify.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f0a13c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='bold' text-anchor='middle' fill='%23181005'%3EMA%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#070b10;--card:#0f1720;--line:#1d2a37;--txt:#eaf0f6;--muted:#9aabbc;--acc:#f0a13c;--acc2:#3ecf8e;--maxw:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:"Inter","Helvetica Neue",Arial,sans-serif;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+#prog{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--acc),var(--acc2));width:0;z-index:60}
+header{position:fixed;inset:0 0 auto 0;z-index:50;padding:20px 0;transition:.4s}
+header.small{padding:10px 0;background:rgba(7,11,16,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:.01em}
+.mark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:13px;font-weight:800;background:linear-gradient(135deg,var(--acc),#d9822b);color:#1a1105}
+.links{display:flex;gap:24px;font-size:14px;color:var(--muted)}
+.links a{position:relative}
+.links a:after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:1px;background:var(--acc);transition:.35s}
+.links a:hover{color:var(--txt)}
+.links a:hover:after{right:0}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:11.5px;letter-spacing:.04em}
+.lang button{background:none;border:0;color:var(--muted);padding:7px 11px;cursor:pointer;font-weight:700;transition:.2s}
+.lang button.on{background:var(--acc);color:#181005}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:150px 0 70px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(assets/hero.jpg) center/cover no-repeat;transform:scale(1.06);animation:kb 26s ease-in-out infinite alternate;filter:saturate(.95)}
+@keyframes kb{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.12) translate3d(-1.5%,-1.5%,0)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,16,.72) 0%,rgba(7,11,16,.55) 40%,rgba(7,11,16,.94) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:#bdf3da;border:1px solid #1c3b2f;background:rgba(14,28,23,.7);padding:8px 14px;border-radius:999px;backdrop-filter:blur(6px)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--acc2);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.72)}}
+h1{font-size:clamp(2.5rem,6.4vw,5rem);line-height:1.02;margin:24px 0 20px;letter-spacing:-.03em}
+h1 em{font-style:normal;background:linear-gradient(100deg,#f0a13c,#ffd8a3 55%,#7ff0c0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(1rem,1.55vw,1.18rem);color:#c3d1de;max-width:640px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 23px;border-radius:13px;font-weight:650;font-size:14.5px;transition:.28s;border:1px solid transparent}
+.btn.p{background:var(--acc);color:#1a1105}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(240,161,60,.32)}
+.btn.s{border-color:#2b3c4c;color:var(--txt);background:rgba(10,16,23,.5)}
+.btn.s:hover{border-color:#4a6a86;transform:translateY(-2px)}
+.stats{display:flex;gap:42px;margin-top:54px;flex-wrap:wrap}
+.stat b{display:block;font-size:2rem;letter-spacing:-.03em;color:#fff}
+.stat span{font-size:12.5px;color:#9fb0c0}
+section{padding:92px 0;position:relative}
+.kicker{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);font-weight:800}
+h2{font-size:clamp(1.75rem,3.3vw,2.6rem);margin:12px 0 0;letter-spacing:-.025em}
+.sec-head{margin-bottom:40px}
+p.body{color:var(--muted);max-width:780px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:linear-gradient(180deg,var(--card),#0b131b);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .4s,border-color .4s,box-shadow .4s}
+.card:hover{transform:translateY(-5px);border-color:#2c455c;box-shadow:0 18px 46px rgba(0,0,0,.35)}
+.card h3{margin:0 0 6px;font-size:1.06rem}
+.meta{font-size:12.5px;color:var(--acc2);letter-spacing:.02em}
+.where{font-size:13px;color:var(--muted);margin-bottom:10px}
+.card ul{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.card li{margin-bottom:7px}
+.tl{position:relative;padding-left:30px}
+.tl:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--acc),transparent 85%)}
+.tl .item{position:relative;padding-bottom:26px}
+.tl .item:before{content:"";position:absolute;left:-26px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(240,161,60,.13)}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.tag{font-size:12.5px;color:#d3e3f0;background:#111c27;border:1px solid var(--line);padding:6px 12px;border-radius:999px;transition:.25s}
+.tag:hover{border-color:var(--acc);color:#fff;transform:translateY(-2px)}
+.bar{margin-top:15px}
+.bar .lab{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:6px}
+.track{height:6px;background:#15202b;border-radius:99px;overflow:hidden}
+.fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width 1.5s cubic-bezier(.2,.8,.2,1)}
+.mosaic{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;align-items:stretch}
+.shot{position:relative;overflow:hidden;border-radius:18px;border:1px solid var(--line);min-height:240px;background:#0b131b}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.8,.2,1),filter .6s;filter:saturate(.92)}
+.shot:hover img{transform:scale(1.07);filter:saturate(1.05)}
+.shot .cap{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;font-size:13px;color:#e9f1f8;background:linear-gradient(transparent,rgba(4,8,12,.9))}
+.videobox{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);margin-bottom:16px;background:#000}
+.videobox video{width:100%;height:auto;filter:saturate(1.02)}
+.videobox .badge{position:absolute;top:14px;left:14px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:rgba(7,11,16,.72);border:1px solid #29394a;padding:7px 11px;border-radius:999px;color:#cfe0ee;backdrop-filter:blur(6px)}
+.videobox .cap{position:absolute;bottom:0;left:0;right:0;padding:44px 20px 18px;font-size:13.5px;background:linear-gradient(transparent,rgba(4,8,12,.92));color:#e6eef6}
+.flow{background:linear-gradient(180deg,#0d1620,#080e14);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:16px}
+.flow svg{width:100%;height:auto;display:block}
+.contact{display:flex;flex-wrap:wrap;gap:13px;margin-top:26px}
+.contact a{display:flex;align-items:center;gap:10px;padding:14px 19px;border:1px solid var(--line);border-radius:13px;font-size:14.5px;transition:.28s;background:#0c141c}
+.contact a:hover{border-color:var(--acc);transform:translateY(-2px);color:#fff}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:13px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin-top:56px;background:rgba(10,16,23,.6)}
+.marquee div{display:flex;gap:38px;white-space:nowrap;animation:scroll 28s linear infinite;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#7f93a5}
+.marquee span b{color:var(--acc)}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:880px){.g3,.g2,.mosaic{grid-template-columns:1fr}.links{display:none}.stats{gap:26px}.hero{padding-top:130px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* licences */
+.lic{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.lic .gifwrap{background:radial-gradient(120% 120% at 50% 0%,#13222f,#080f16);border-bottom:1px solid var(--line);overflow:hidden}
+.lic .gifwrap img{width:100%;height:auto;max-height:200px;object-fit:cover;display:block;transform:scale(1.01);transition:transform .6s,filter .6s}
+.lic:hover .gifwrap img{transform:scale(1.045);filter:saturate(1.1)}
+.licbody{padding:22px 26px 26px}
+.lic h3{margin:0 0 8px;font-size:1.06rem}
+.lic .badge2{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#0f1a12;background:var(--acc2);padding:4px 9px;border-radius:6px;font-weight:800;margin-bottom:12px}
+@media(max-width:880px){.stats{gap:22px}}
+@media(max-width:880px){.nav{flex-wrap:wrap;gap:12px}.links{order:3;width:100%;display:flex;gap:16px;overflow-x:auto;white-space:nowrap;border-top:1px solid var(--line);padding-top:9px;font-size:12.5px;scrollbar-width:none}.links::-webkit-scrollbar{display:none}.hero{padding-top:150px}.stats{gap:24px}}
+
+.seeking{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.seeking span{font-size:12.5px;color:#cfe0ee;background:rgba(10,16,23,.62);border:1px solid var(--line);padding:6px 11px;border-radius:999px;backdrop-filter:blur(6px)}
+.langcard{margin-top:16px}
+.langrow{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.langrow:last-child{border-bottom:0}
+.lname{font-weight:650;color:#eaf0f6;white-space:nowrap}
+.llev{color:var(--muted);text-align:right}
+.ocard{display:flex;gap:14px;align-items:flex-start}
+.oico{font-size:20px;line-height:1.2}
+.ocard h3{margin:0 0 4px;font-size:1rem}
+.ocard .where{margin:0 0 6px}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mehrez Abkhoukh","jobTitle":"Ingegnere meccanico ed energetico","description":"Ingegnere meccanico ed energetico, studente del Master in Engineering for the Food Industry all'Università di Parma.","email":"mailto:abkhoukh.mehrez@gmail.com","telephone":"+393515772605","url":"https://mehrez-ab.netlify.app/","sameAs":["https://www.linkedin.com/in/mehrez-abkhoukh"],"address":{"@type":"PostalAddress","addressLocality":"Parma","addressCountry":"IT"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Università di Parma"},{"@type":"CollegeOrUniversity","name":"Université de Béjaïa"}],"knowsLanguage":["it","fr","en","ar","kab"],"hasCredential":["Patente B","Patente del carrello elevatore (muletto)"]}
+</script>
+</head>
+<body>
+<div id="prog"></div>
+<header id="hdr"><div class="wrap nav">
+  <a class="brand" href="#top"><span class="mark">MA</span><span>Mehrez Abkhoukh</span></a>
+  <nav class="links">
+    <a href="#impianti" data-it="Impianti" data-fr="Installations" data-en="Plants">Impianti</a>
+    <a href="#profilo" data-it="Profilo" data-fr="Profil" data-en="Profile">Profilo</a>
+    <a href="#esperienza" data-it="Esperienza" data-fr="Expérience" data-en="Experience">Esperienza</a>
+    <a href="#progetti" data-it="Progetti" data-fr="Projets" data-en="Projects">Progetti</a>
+    <a href="#oltre" data-it="Oltre" data-fr="Engagement" data-en="Beyond work">Oltre</a>
+    <a href="#contatti" data-it="Contatti" data-fr="Contact" data-en="Contact">Contatti</a>
+  </nav>
+  <div class="lang"><button id="it" class="on" onclick="setLang('it')">IT</button><button id="fr" onclick="setLang('fr')">FR</button><button id="en" onclick="setLang('en')">EN</button></div>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="bg"></div>
+  <div class="wrap">
+    <span class="eyebrow reveal in"><span class="dot"></span><span data-it="Disponibile per un tirocinio da gennaio 2027" data-fr="Disponible pour un stage dès janvier 2027" data-en="Available for an internship from January 2027">Disponibile per un tirocinio da gennaio 2027</span></span>
+    <h1 class="reveal in"><span data-it="Processi termici e impianti," data-fr="Procédés thermiques et installations," data-en="Thermal processes and plants,">Processi termici e impianti,</span><br><em data-it="dal calcolo alla linea." data-fr="du calcul à la ligne." data-en="from calculation to the line.">dal calcolo alla linea.</em></h1>
+    <p class="lead reveal in" data-it="Ingegnere meccanico ed energetico, iscritto alla Laurea magistrale in Engineering for the Food Industry (LM-33) dell'Università di Parma, II anno. Dimensiono scambiatori e linee di pastorizzazione, analizzo i consumi energetici e seguo la manutenzione delle macchine rotanti." data-fr="Ingénieur mécanique et énergétique, inscrit en laurea magistrale en Engineering for the Food Industry (LM-33) à l'Université de Parme, 2e année. Je dimensionne des échangeurs et des lignes de pasteurisation, j'analyse les consommations énergétiques et je suis la maintenance des machines tournantes." data-en="Mechanical and energy engineer, enrolled in the Laurea Magistrale in Engineering for the Food Industry (LM-33) at the University of Parma, 2nd year. I size heat exchangers and pasteurisation lines, analyse energy consumption and follow the maintenance of rotating machinery.">Ingegnere meccanico ed energetico, iscritto alla Laurea magistrale in Engineering for the Food Industry (LM-33) dell'Università di Parma, II anno. Dimensiono scambiatori e linee di pastorizzazione, analizzo i consumi energetici e seguo la manutenzione delle macchine rotanti.</p>
+    <div class="seeking reveal in">
+      <span data-it="Tirocinio curriculare con CFU" data-fr="Stage curricular avec crédits" data-en="Curricular internship with credits">Tirocinio curriculare con CFU</span>
+      <span data-it="Full-time" data-fr="Temps plein" data-en="Full-time">Full-time</span>
+      <span data-it="Da gennaio 2027" data-fr="Dès janvier 2027" data-en="From January 2027">Da gennaio 2027</span>
+      <span data-it="Durata da concordare" data-fr="Durée à convenir" data-en="Duration to be agreed">Durata da concordare</span>
+      <span data-it="Tesi in azienda: disponibile" data-fr="Mémoire en entreprise : possible" data-en="Thesis in company: available">Tesi in azienda: disponibile</span>
+    </div>
+    <div class="cta reveal in">
+      <a class="btn p" href="mailto:abkhoukh.mehrez@gmail.com"><span data-it="Scrivimi" data-fr="Écris-moi" data-en="Email me">Scrivimi</span> →</a>
+      <a class="btn s" href="cv-mehrez-abkhoukh.pdf" download><span data-it="Scarica il CV" data-fr="Télécharger le CV" data-en="Download CV">Scarica il CV</span> ↓</a>
+      <a class="btn s" href="https://www.linkedin.com/in/mehrez-abkhoukh" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <div class="stats reveal in">
+      <div class="stat"><b data-count="2">2</b><span data-it="tirocini industriali" data-fr="stages industriels" data-en="industrial internships">tirocini industriali</span></div>
+      <div class="stat"><b data-count="5">5</b><span data-it="lingue parlate" data-fr="langues parlées" data-en="languages spoken">lingue parlate</span></div>
+      <div class="stat"><b data-count="2027">2027</b><span data-it="laurea prevista" data-fr="diplôme prévu" data-en="graduation expected">laurea prevista</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee"><div id="mq"></div></div>
+
+<section id="impianti">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker" data-it="Impianti" data-fr="Installations" data-en="Plants">Impianti</div><h2 data-it="Dove il calcolo incontra l'acciaio" data-fr="Là où le calcul rencontre l'acier" data-en="Where calculation meets steel">Dove il calcolo incontra l'acciaio</h2></div>
+    <div class="videobox reveal">
+      <video autoplay muted loop playsinline poster="assets/hero.jpg" preload="metadata"><source src="assets/loop.mp4" type="video/mp4"></video>
+      <span class="badge" data-it="Linea di pastorizzazione" data-fr="Ligne de pasteurisation" data-en="Pasteurisation line">Linea di pastorizzazione</span>
+      <div class="cap" data-it="Scambiatori, tubazioni e vapore: l'ambiente in cui lavoro." data-fr="Échangeurs, tuyauteries et vapeur : l'environnement dans lequel je travaille." data-en="Heat exchangers, piping and steam: the environment I work in.">Scambiatori, tubazioni e vapore: l'ambiente in cui lavoro.</div>
+    </div>
+    <div class="mosaic">
+      <div class="shot reveal"><img src="assets/scambiatore.jpg" alt="Scambiatore a piastre" loading="lazy"><div class="cap" data-it="Scambiatore a piastre — dimensionamento e integrazione CIP" data-fr="Échangeur à plaques — dimensionnement et intégration CIP" data-en="Plate heat exchanger — sizing and CIP integration">Scambiatore a piastre — dimensionamento e integrazione CIP</div></div>
+      <div class="shot reveal"><img src="assets/caldaie.jpg" alt="Sala caldaie" loading="lazy"><div class="cap" data-it="Utilità — vapore, aria compressa, acqua di processo" data-fr="Utilités — vapeur, air comprimé, eau de procédé" data-en="Utilities — steam, compressed air, process water">Utilità — vapore, aria compressa, acqua di processo</div></div>
+    </div>
+    <div class="flow reveal">
+      <svg viewBox="0 0 1000 190" role="img" aria-label="Process flow">
+        <defs>
+          <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0a13c"/><stop offset="1" stop-color="#3ecf8e"/></linearGradient>
+        </defs>
+        <path id="pipe" d="M80 110 H300 H560 H840" stroke="#1e2f3f" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M80 110 H300 H560 H840" stroke="url(#ln)" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="10 14" opacity=".9">
+          <animate attributeName="stroke-dashoffset" from="0" to="-240" dur="4s" repeatCount="indefinite"/>
+        </path>
+        <g fill="#0f1a24" stroke="#31485d" stroke-width="2">
+          <rect x="34" y="72" width="92" height="76" rx="12"/>
+          <rect x="300" y="60" width="96" height="100" rx="12"/>
+          <circle cx="560" cy="110" r="52"/>
+          <rect x="770" y="70" width="120" height="80" rx="12"/>
+        </g>
+        <g fill="#9fb2c4" font-family="Arial" font-size="15" text-anchor="middle">
+          <text x="80" y="170" data-it="Serbatoio" data-fr="Cuve" data-en="Tank">Serbatoio</text>
+          <text x="348" y="178" data-it="Scambiatore" data-fr="Échangeur" data-en="Exchanger">Scambiatore</text>
+          <text x="560" y="178" data-it="Pastorizzazione" data-fr="Pasteurisation" data-en="Pasteurisation">Pastorizzazione</text>
+          <text x="830" y="170" data-it="Confezionamento" data-fr="Conditionnement" data-en="Filling">Confezionamento</text>
+        </g>
+        <g fill="#f0a13c">
+          <circle r="6"><animateMotion dur="6s" repeatCount="indefinite" path="M80 110 H840"/></circle>
+          <circle r="4" fill="#3ecf8e"><animateMotion dur="6s" begin="2s" repeatCount="indefinite" path="M80 110 H840"/></circle>
+          <circle r="4" fill="#ffd8a3"><animateMotion dur="6s" begin="4s" repeatCount="indefinite" path="M80 110 H840"/></circle>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="profilo">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker" data-it="Profilo" data-fr="Profil" data-en="Profile">Profilo</div><h2 data-it="Dall'equazione al campo" data-fr="De l'équation au terrain" data-en="From the equation to the floor">Dall'equazione al campo</h2></div>
+    <div class="grid g2">
+      <p class="body reveal" data-it="La mia formazione unisce termodinamica, trasmissione del calore e fluidodinamica computazionale a un'esperienza diretta in impianto: bilanci vapore e osmosi inversa in un complesso agroalimentare, ispezione di turbine a gas e compressori in un sito ad alta criticità." data-fr="Ma formation associe thermodynamique, transferts thermiques et CFD à une expérience directe en usine : bilans vapeur et osmose inverse dans un complexe agroalimentaire, inspection de turbines à gaz et de compresseurs sur un site à haut risque." data-en="My training combines thermodynamics, heat transfer and CFD with hands-on plant experience: steam and reverse-osmosis balances in a food complex, inspection of gas turbines and compressors on a high-risk site.">La mia formazione unisce termodinamica, trasmissione del calore e fluidodinamica computazionale a un'esperienza diretta in impianto: bilanci vapore e osmosi inversa in un complesso agroalimentare, ispezione di turbine a gas e compressori in un sito ad alta criticità.</p>
+      <p class="body reveal" data-it="Cerco un tirocinio in cui il calcolo diventi una decisione industriale: ridurre un consumo, aumentare la disponibilità di una linea, rendere ripetibile un dimensionamento." data-fr="Je cherche un stage où le calcul devient une décision industrielle : réduire une consommation, augmenter la disponibilité d'une ligne, rendre un dimensionnement reproductible." data-en="I am looking for an internship where calculation becomes an industrial decision: cutting a consumption, raising a line's availability, making a sizing method repeatable.">Cerco un tirocinio in cui il calcolo diventi una decisione industriale: ridurre un consumo, aumentare la disponibilità di una linea, rendere ripetibile un dimensionamento.</p>
+    </div>
+  </div>
+</section>
+
+<section id="esperienza">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker" data-it="Esperienza" data-fr="Expérience" data-en="Experience">Esperienza</div><h2 data-it="Due impianti, due scuole" data-fr="Deux usines, deux écoles" data-en="Two plants, two schools">Due impianti, due scuole</h2></div>
+    <div class="tl">
+      <div class="item reveal"><div class="card">
+        <h3 data-it="Tirocinante in ingegneria della manutenzione" data-fr="Stagiaire en ingénierie de maintenance" data-en="Maintenance engineering intern">Tirocinante in ingegneria della manutenzione</h3>
+        <div class="meta">SONATRACH — RTC Béjaïa · dic. 2024 – gen. 2025</div><div class="where">Béjaïa, Algeria</div>
+        <ul>
+          <li data-it="Manutenzione e ispezione su turbine a gas GE 5002C/D e compressori centrifughi." data-fr="Maintenance et inspection de turbines à gaz GE 5002C/D et de compresseurs centrifuges." data-en="Maintenance and inspection of GE 5002C/D gas turbines and centrifugal compressors.">Manutenzione e ispezione su turbine a gas GE 5002C/D e compressori centrifughi.</li>
+          <li data-it="Revisioni maggiori: camera di combustione e percorso dei gas caldi." data-fr="Grandes révisions : chambre de combustion et circuit des gaz chauds." data-en="Major overhauls: combustion chamber and hot gas path.">Revisioni maggiori: camera di combustione e percorso dei gas caldi.</li>
+          <li data-it="Allineamento, rapporti tecnici, procedure HSE in impianto ad alto rischio." data-fr="Alignement, rapports techniques, procédures HSE en installation à haut risque." data-en="Alignment, technical reports and HSE procedures on a high-risk site.">Allineamento, rapporti tecnici, procedure HSE in impianto ad alto rischio.</li>
+        </ul>
+      </div></div>
+      <div class="item reveal"><div class="card">
+        <h3 data-it="Tirocinante in ingegneria energetica" data-fr="Stagiaire en ingénierie énergétique" data-en="Energy engineering intern">Tirocinante in ingegneria energetica</h3>
+        <div class="meta">CEVITAL SPA · apr. – mag. 2022</div><div class="where">Béjaïa, Algeria</div>
+        <ul>
+          <li data-it="Studi su cicli vapore, caldaie, scambiatori e motori di grande potenza." data-fr="Études sur cycles vapeur, chaudières, échangeurs et moteurs de forte puissance." data-en="Studies on steam cycles, boilers, heat exchangers and large motors.">Studi su cicli vapore, caldaie, scambiatori e motori di grande potenza.</li>
+          <li data-it="Bilanci termici da dati di campo per misure di efficienza energetica." data-fr="Bilans thermiques à partir de données terrain pour des mesures d'efficacité énergétique." data-en="Heat balances from field data to support energy-efficiency measures.">Bilanci termici da dati di campo per misure di efficienza energetica.</li>
+          <li data-it="Trattamento acque di processo e linee di osmosi inversa." data-fr="Traitement des eaux de procédé et lignes d'osmose inverse." data-en="Process water treatment and reverse-osmosis lines.">Trattamento acque di processo e linee di osmosi inversa.</li>
+        </ul>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section id="progetti">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker" data-it="Progetti" data-fr="Projets" data-en="Projects">Progetti</div><h2 data-it="Il calcolo che si vede in fabbrica" data-fr="Le calcul qui se voit à l'usine" data-en="Calculation you can see in the plant">Il calcolo che si vede in fabbrica</h2></div>
+    <div class="grid g2">
+      <div class="card reveal">
+        <h3 data-it="Dimensionamento termico di linee di pastorizzazione" data-fr="Dimensionnement thermique de lignes de pasteurisation" data-en="Thermal sizing of pasteurisation lines">Dimensionamento termico di linee di pastorizzazione</h3>
+        <div class="where" data-it="Università di Parma · 2025 – 2026" data-fr="Université de Parme · 2025 – 2026" data-en="University of Parma · 2025 – 2026">Università di Parma · 2025 – 2026</div>
+        <p class="body" data-it="Coefficienti di scambio, fabbisogni energetici e integrazione CIP per attrezzature di processo alimentare." data-fr="Coefficients d'échange, besoins énergétiques et intégration CIP pour des équipements de transformation alimentaire." data-en="Heat-transfer coefficients, energy requirements and CIP integration for food processing equipment.">Coefficienti di scambio, fabbisogni energetici e integrazione CIP per attrezzature di processo alimentare.</p>
+        <div class="tags"><span class="tag">Heat exchangers</span><span class="tag">CIP</span><span class="tag">Bilanci</span></div>
+      </div>
+      <div class="card reveal">
+        <h3 data-it="Diagnosi energetica di sistemi termofluidici" data-fr="Diagnostic énergétique de systèmes thermofluidiques" data-en="Energy diagnosis of thermo-fluid systems">Diagnosi energetica di sistemi termofluidici</h3>
+        <div class="where" data-it="Tesi di laurea magistrale · Béjaïa, 2025" data-fr="Mémoire de master · Béjaïa, 2025" data-en="Master thesis · Béjaïa, 2025">Tesi di laurea magistrale · Béjaïa, 2025</div>
+        <p class="body" data-it="Modellazione e ottimizzazione delle prestazioni con ANSYS Fluent e MATLAB, confronto con i dati di esercizio." data-fr="Modélisation et optimisation des performances avec ANSYS Fluent et MATLAB, confrontation aux données d'exploitation." data-en="Performance modelling and optimisation with ANSYS Fluent and MATLAB, compared against operating data.">Modellazione e ottimizzazione delle prestazioni con ANSYS Fluent e MATLAB, confronto con i dati di esercizio.</p>
+        <div class="tags"><span class="tag">ANSYS Fluent</span><span class="tag">MATLAB</span><span class="tag">CFD</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="competenze">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker" data-it="Competenze" data-fr="Compétences" data-en="Skills">Competenze</div><h2 data-it="Strumenti e metodo" data-fr="Outils et méthode" data-en="Tools and method">Strumenti e metodo</h2></div>
+    <div class="grid g2">
+      <div class="card reveal"><h3 data-it="Processo e impianti" data-fr="Procédés et installations" data-en="Process and plants">Processo e impianti</h3>
+        <p class="body" data-it="Scambiatori di calore e processi termici · Pastorizzazione, CIP e progettazione igienica · HACCP · Manutenzione preventiva e analisi delle cause alla radice" data-fr="Échangeurs de chaleur et procédés thermiques · Pasteurisation, NEP/CIP et conception hygiénique · HACCP · Maintenance préventive et analyse des causes racines" data-en="Heat exchangers and thermal processes · Pasteurisation, CIP and hygienic design · HACCP · Preventive maintenance and root-cause analysis">Scambiatori di calore e processi termici · Pastorizzazione, CIP e progettazione igienica · HACCP · Manutenzione preventiva e analisi delle cause alla radice</p>
+      </div>
+      <div class="card reveal"><h3 data-it="Calcolo e dati" data-fr="Calcul et données" data-en="Calculation and data">Calcolo e dati</h3>
+        <p class="body" data-it="ANSYS Fluent (CFD) · MATLAB · Excel (analisi dei consumi, budget, report) · SolidWorks · AutoCAD" data-fr="ANSYS Fluent (CFD) · MATLAB · Excel (analyse des consommations, budget, reporting) · SolidWorks · AutoCAD" data-en="ANSYS Fluent (CFD) · MATLAB · Excel (consumption analysis, budget, reporting) · SolidWorks · AutoCAD">ANSYS Fluent (CFD) · MATLAB · Excel (analisi dei consumi, budget, report) · SolidWorks · AutoCAD</p>
+      </div>
+    </div>
+    <div class="tags reveal"><span class="tag" data-it="Cicli vapore" data-fr="Cycles vapeur" data-en="Steam cycles">Cicli vapore</span><span class="tag" data-it="Caldaie" data-fr="Chaudières" data-en="Boilers">Caldaie</span><span class="tag" data-it="Osmosi inversa" data-fr="Osmose inverse" data-en="Reverse osmosis">Osmosi inversa</span><span class="tag" data-it="Efficienza energetica" data-fr="Efficacité énergétique" data-en="Energy efficiency">Efficienza energetica</span><span class="tag">TPM</span><span class="tag">KBI</span><span class="tag">HSE</span><span class="tag" data-it="Turbomacchine" data-fr="Turbomachines" data-en="Turbomachinery">Turbomacchine</span><span class="tag" data-it="Bilanci materia" data-fr="Bilans matière" data-en="Mass balances">Bilanci materia</span></div>
+
+    <div class="card reveal langcard">
+      <h3 data-it="Lingue e livelli" data-fr="Langues et niveaux" data-en="Languages and levels">Lingue e livelli</h3>
+      <div class="langrow"><span class="lname">Italiano</span><span class="llev" data-it="B1 — in progressione, uso quotidiano e accademico a Parma" data-fr="B1 — en progression, usage quotidien et académique à Parme" data-en="B1 — improving, daily and academic use in Parma">B1 — in progressione, uso quotidiano e accademico a Parma</span></div>
+      <div class="langrow"><span class="lname">Français</span><span class="llev" data-it="C1/C2 — fluente" data-fr="C1/C2 — courant" data-en="C1/C2 — fluent">C1/C2 — fluente</span></div>
+      <div class="langrow"><span class="lname">English</span><span class="llev" data-it="Intermedio" data-fr="Intermédiaire" data-en="Intermediate">Intermedio</span></div>
+      <div class="langrow"><span class="lname">العربية</span><span class="llev" data-it="Madrelingua" data-fr="Langue maternelle" data-en="Native">Madrelingua</span></div>
+      <div class="langrow"><span class="lname">Tamazight (kabyle)</span><span class="llev" data-it="Madrelingua" data-fr="Langue maternelle" data-en="Native">Madrelingua</span></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="formazione">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker" data-it="Formazione" data-fr="Formation" data-en="Education">Formazione</div><h2 data-it="Parma, Béjaïa" data-fr="Parme, Béjaïa" data-en="Parma, Béjaïa">Parma, Béjaïa</h2></div>
+    <div class="grid g3">
+      <div class="card reveal">
+        <h3 data-it="Laurea magistrale in Engineering for the Food Industry" data-fr="Laurea magistrale en Engineering for the Food Industry" data-en="MSc in Engineering for the Food Industry">Laurea magistrale in Engineering for the Food Industry</h3>
+        <div class="where">Università di Parma · 2025 – 2027, <span data-it="II anno" data-fr="2e année" data-en="2nd year">II anno</span></div>
+        <p class="body" data-it="Laurea magistrale biennale (LM-33): non è un master di I livello." data-fr="Laurea magistrale en deux ans (LM-33) : ce n'est pas un master d'un an." data-en="Two-year Laurea magistrale (LM-33): not a one-year postgraduate Master.">Laurea magistrale biennale (LM-33): non è un master di I livello.</p>
+        <p class="body" data-it="Insegnamenti ufficiali: Heat and Mass Transfer in Food Processing · Food Hygiene and Microbiology · Utility Plants Design · Food Industry Systems · Fluid Machinery for Food Industry · Food Packaging Materials and Technology · Mechanical Automation for the Food Industry · Food Machinery Design · Digital Twin in Food Industry." data-fr="Enseignements officiels : Heat and Mass Transfer in Food Processing · Food Hygiene and Microbiology · Utility Plants Design · Food Industry Systems · Fluid Machinery for Food Industry · Food Packaging Materials and Technology · Mechanical Automation for the Food Industry · Food Machinery Design · Digital Twin in Food Industry." data-en="Official course units: Heat and Mass Transfer in Food Processing · Food Hygiene and Microbiology · Utility Plants Design · Food Industry Systems · Fluid Machinery for Food Industry · Food Packaging Materials and Technology · Mechanical Automation for the Food Industry · Food Machinery Design · Digital Twin in Food Industry.">Insegnamenti ufficiali: Heat and Mass Transfer in Food Processing · Food Hygiene and Microbiology · Utility Plants Design · Food Industry Systems · Fluid Machinery for Food Industry · Food Packaging Materials and Technology · Mechanical Automation for the Food Industry · Food Machinery Design · Digital Twin in Food Industry.</p>
+        <p class="body" data-it="Progetto: dimensionamento termico di linee di pastorizzazione (2025–2026)." data-fr="Projet : dimensionnement thermique de lignes de pasteurisation (2025–2026)." data-en="Project: thermal design of pasteurisation lines (2025–2026).">Progetto: dimensionamento termico di linee di pastorizzazione (2025–2026).</p>
+      </div>
+      <div class="card reveal">
+        <h3 data-it="Laurea magistrale in Ingegneria Meccanica — Energetica" data-fr="Master en génie mécanique — énergétique" data-en="MSc Mechanical Engineering — Energy">Laurea magistrale in Ingegneria Meccanica — Energetica</h3>
+        <div class="where">Università di Béjaïa · 2023 – 2025</div>
+        <p class="body" data-it="Tesi: diagnosi, ottimizzazione delle prestazioni e analisi energetica di sistemi termofluidici industriali, con modellazione CFD (ANSYS Fluent)." data-fr="Mémoire : diagnostic, optimisation des performances et analyse énergétique de systèmes thermofluidiques industriels, avec modélisation CFD (ANSYS Fluent)." data-en="Thesis: diagnosis, performance optimisation and energy analysis of industrial thermo-fluid systems, with CFD modelling (ANSYS Fluent).">Tesi: diagnosi, ottimizzazione delle prestazioni e analisi energetica di sistemi termofluidici industriali, con modellazione CFD (ANSYS Fluent).</p>
+      </div>
+      <div class="card reveal">
+        <h3 data-it="Laurea triennale in Ingegneria Meccanica — Energetica" data-fr="Licence en génie mécanique — énergétique" data-en="BSc Mechanical Engineering — Energy">Laurea triennale in Ingegneria Meccanica — Energetica</h3>
+        <div class="where">Università di Béjaïa · 2019 – 2022</div>
+        <p class="body" data-it="Tesi: metodi per la riduzione della tossicità dei gas di scarico nei motori a combustione interna." data-fr="Projet de fin d’études : méthodes de réduction de la toxicité des gaz d’échappement des moteurs à combustion interne." data-en="Final-year project: methods for reducing exhaust-gas toxicity in internal combustion engines.">Tesi: metodi per la riduzione della tossicità dei gas di scarico nei motori a combustione interna.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="patenti">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker" data-it="Patenti e mobilità" data-fr="Permis et mobilité" data-en="Licences and mobility">Patenti e mobilità</div><h2 data-it="Autonomo negli spostamenti" data-fr="Autonome dans les déplacements" data-en="Independent on the move">Autonomo negli spostamenti</h2></div>
+    <div class="grid g2">
+      <article class="card lic reveal">
+        <div class="gifwrap"><img src="assets/patente_b.gif" alt="Patente B italiana con automobile" loading="lazy" width="600" height="450"></div>
+        <div class="licbody">
+          <span class="badge2" data-it="Mobilità" data-fr="Mobilité" data-en="Mobility">Mobilità</span>
+          <h3 data-it="Patente B, con veicolo personale" data-fr="Permis B, avec véhicule personnel" data-en="Category B licence, own vehicle">Patente B, con veicolo personale</h3>
+          <p class="body" data-it="Spostamenti autonomi a Parma e provincia, trasferte in Italia, in Francia e in Europa senza vincoli di orario." data-fr="Déplacements autonomes à Parme et dans sa province, missions en Italie, en France et en Europe sans contrainte d’horaire." data-en="Independent travel in Parma and its province, assignments across Italy, France and Europe without time constraints.">Spostamenti autonomi a Parma e provincia, trasferte in Italia, in Francia e in Europa senza vincoli di orario.</p>
+        </div>
+      </article>
+      <article class="card lic reveal">
+        <div class="gifwrap"><img src="assets/muletto.gif" alt="Carrello elevatore che solleva un pallet in magazzino" loading="lazy" width="600" height="450"></div>
+        <div class="licbody">
+          <span class="badge2" data-it="Logistica" data-fr="Logistique" data-en="Logistics">Logistica</span>
+          <h3 data-it="Patente del carrello elevatore (muletto)" data-fr="Permis chariot élévateur" data-en="Forklift operator licence">Patente del carrello elevatore (muletto)</h3>
+          <p class="body" data-it="Abilitazione alla conduzione del carrello elevatore: utile in magazzino, nelle piattaforme logistiche e nella catena del freddo." data-fr="Habilitation à la conduite du chariot élévateur : utile en entrepôt, sur les plateformes logistiques et dans la chaîne du froid." data-en="Forklift operator licence: useful in warehousing, logistics platforms and the cold chain.">Abilitazione alla conduzione del carrello elevatore: utile in magazzino, nelle piattaforme logistiche e nella catena del freddo.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section id="oltre">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker" data-it="Oltre il calcolo" data-fr="Au-delà du calcul" data-en="Beyond the calculation">Oltre il calcolo</div><h2 data-it="Impegno e apertura internazionale" data-fr="Engagement et ouverture internationale" data-en="Commitment and international exposure">Impegno e apertura internazionale</h2></div>
+    <div class="grid g2">
+      <div class="card reveal ocard"><span class="oico">🌍</span><div><h3 data-it="FAO World Food Forum — Youth Assembly" data-fr="FAO World Food Forum — Youth Assembly" data-en="FAO World Food Forum — Youth Assembly">FAO World Food Forum — Youth Assembly</h3><div class="where">Roma · 2024</div><p class="body" data-it="Delegato alla Youth Assembly: sistemi alimentari, innovazione e politiche giovanili." data-fr="Délégué à la Youth Assembly : systèmes alimentaires, innovation et politiques de jeunesse." data-en="Delegate at the Youth Assembly: food systems, innovation and youth policies.">Delegato alla Youth Assembly: sistemi alimentari, innovazione e politiche giovanili.</p></div></div>
+      <div class="card reveal ocard"><span class="oico">🎓</span><div><h3>SDG Summer School</h3><div class="where">Université Paris-Saclay · 2024</div><p class="body" data-it="Percorso internazionale sugli obiettivi di sviluppo sostenibile." data-fr="Parcours international sur les objectifs de développement durable." data-en="International programme on the sustainable development goals.">Percorso internazionale sugli obiettivi di sviluppo sostenibile.</p></div></div>
+      <div class="card reveal ocard"><span class="oico">🏅</span><div><h3 data-it="Giochi olimpici e paralimpici di Parigi 2024" data-fr="Jeux olympiques et paralympiques de Paris 2024" data-en="Paris 2024 Olympic and Paralympic Games">Giochi olimpici e paralimpici di Parigi 2024</h3><div class="where">Paris · 2024</div><p class="body" data-it="Volontario durante i Giochi." data-fr="Bénévole pendant les Jeux." data-en="Volunteer during the Games.">Volontario durante i Giochi.</p></div></div>
+      <div class="card reveal ocard"><span class="oico">👥</span><div><h3 data-it="Presidente dell'associazione studentesca" data-fr="Président de l'association étudiante" data-en="Student association president">Presidente dell'associazione studentesca</h3><div class="where">Università di Béjaïa · 2022 – 2024</div><p class="body" data-it="Eventi, workshop tecnici, orientamento professionale e coordinamento di team." data-fr="Événements, ateliers techniques, orientation professionnelle et coordination d'équipes." data-en="Events, technical workshops, career guidance and team coordination.">Eventi, workshop tecnici, orientamento professionale e coordinamento di team.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contatti">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker" data-it="Contatti" data-fr="Contact" data-en="Contact">Contatti</div><h2 data-it="Parliamone" data-fr="Parlons-en" data-en="Let’s talk">Parliamone</h2></div>
+    <p class="body reveal" data-it="Cerco un tirocinio curriculare con CFU in processi termici, utilities o manutenzione di impianti per l'industria alimentare, a Parma e provincia. Disponibile full-time da gennaio 2027, durata da concordare con l'azienda e l'Università di Parma, tesi in azienda possibile." data-fr="Je cherche un stage curricular avec crédits en procédés thermiques, utilities ou maintenance d'installations pour l'industrie alimentaire, à Parme et sa province. Disponible à temps plein dès janvier 2027, durée à convenir avec l'entreprise et l'Université de Parme, mémoire en entreprise possible." data-en="I am looking for a curricular internship with credits in thermal processes, utilities or plant maintenance for the food industry, in Parma and its province. Available full-time from January 2027, duration to be agreed with the company and the University of Parma, thesis in company possible.">Cerco un tirocinio curriculare con CFU in processi termici, utilities o manutenzione di impianti per l'industria alimentare, a Parma e provincia. Disponibile full-time da gennaio 2027, durata da concordare con l'azienda e l'Università di Parma, tesi in azienda possibile.</p>
+    <p class="body reveal" data-it="Patente B con veicolo personale e patente del carrello elevatore (muletto)." data-fr="Permis B avec véhicule personnel et permis chariot élévateur." data-en="Category B licence with own vehicle and forklift operator licence.">Patente B con veicolo personale e patente del carrello elevatore (muletto).</p>
+    <div class="contact reveal">
+      <a href="mailto:abkhoukh.mehrez@gmail.com">✉ abkhoukh.mehrez@gmail.com</a>
+      <a href="tel:+393515772605">☎ +39 351 577 2605</a>
+      <a href="https://www.linkedin.com/in/mehrez-abkhoukh" target="_blank" rel="noopener">in LinkedIn</a>
+      <a href="cv-mehrez-abkhoukh.pdf" download>↓ CV IT</a><a href="cv-mehrez-abkhoukh-fr.pdf" download>↓ CV FR</a><a href="cv-mehrez-abkhoukh-en.pdf" download>↓ CV EN</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© <span id="y">2026</span> Mehrez Abkhoukh · Parma, Italia</div></footer>
+
+<script>
+const hdr=document.getElementById('hdr'),prog=document.getElementById('prog');
+addEventListener('scroll',()=>{
+  hdr.classList.toggle('small',scrollY>40);
+  const h=document.documentElement.scrollHeight-innerHeight;
+  prog.style.width=(h>0?(scrollY/h)*100:0)+'%';
+});
+document.getElementById('y').textContent=new Date().getFullYear();
+
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const bio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.fill').forEach((f,i)=>setTimeout(()=>f.style.width=f.dataset.w+'%',i*130));bio.unobserve(e.target)}})},{threshold:.28});
+document.querySelectorAll('.card').forEach(c=>{if(c.querySelector('.fill'))bio.observe(c)});
+
+function animateCount(el){
+  const target=+el.dataset.count,t0=performance.now(),dur=1400;
+  function step(t){const p=Math.max(0,Math.min((t-t0)/dur,1));el.textContent=Math.max(0,Math.round(target*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(step)}
+  requestAnimationFrame(step);
+}
+const cio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){animateCount(e.target);cio.unobserve(e.target)}})},{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+const mq=document.getElementById('mq');
+const words={it:['Pastorizzazione','Scambiatori','CIP','Efficienza energetica','Manutenzione','Utilities','Scambiatori di calore','HACCP','CFD','Sicurezza'],fr:['Pasteurisation','Échangeurs','CIP','Efficacité énergétique','Maintenance','Utilities','Échangeurs de chaleur','HACCP','CFD','Sécurité'],en:['Pasteurisation','Heat exchangers','CIP','Energy efficiency','Maintenance','Utilities','Heat exchangers','HACCP','CFD','Safety']};
+function fillMq(l){const w=words[l];mq.innerHTML=w.concat(w).map(x=>'<span><b>◆</b> '+x+'</span>').join('')}
+fillMq('it');
+
+function setLang(l){
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-it]').forEach(el=>{const v=el.dataset[l];if(v)el.innerHTML=v});
+  ['it','fr','en'].forEach(k=>document.getElementById(k).classList.toggle('on',k===l));
+  fillMq(l);
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+try{const saved=localStorage.getItem('lang');if(saved&&saved!=='it')setLang(saved)}catch(e){}
+</script>
+</body>
+</html>
