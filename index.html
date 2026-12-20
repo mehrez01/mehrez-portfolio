@@ -122,7 +122,7 @@ footer{padding:10px 0 40px;color:var(--muted);font-size:13px}
 
   <section class="blk"><div class="eyebrow"><span class="num"></span><span id="s2"></span></div><h2 id="h2t"></h2><div class="grid" id="xp"></div></section>
 
-  <section class="blk"><div class="eyebrow"><span class="num"></span><span id="s3"></span></div><h2 id="h3t"></h2><div class="grid" id="pj"></div></section>
+  <section class="blk" id="progetti"><div class="eyebrow"><span class="num"></span><span id="s3"></span></div><h2 id="h3t"></h2><div class="grid" id="pj"></div></section>
 
   <section class="blk"><div class="eyebrow"><span class="num"></span><span id="s4"></span></div><h2 id="h4t"></h2><div id="sk"></div></section>
 
@@ -196,11 +196,7 @@ function initAnim(){
   document.querySelectorAll('.blk > *, .hero .chips, .hero .stats, .hero .cta').forEach(el=>{ el.classList.add('reveal'); io.observe(el); });
 }
 function countUp(root){
-  root.querySelectorAll('.stat b').forEach(b=>{
-    const target = parseInt(b.dataset.n,10)||0; const t0=performance.now(); const dur=900;
-    function step(t){ const p=Math.max(0,Math.min(1,(t-t0)/dur)); b.textContent = p>=1 ? target : Math.round(target*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
-    requestAnimationFrame(step);
-  });
+  root.querySelectorAll('.stat b').forEach((b,k)=>{ b.textContent=b.dataset.n; b.animate([{transform:'translateY(8px) scale(.92)',opacity:.4},{transform:'none',opacity:1}],{duration:700,delay:k*90,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'}); });
 }
 addEventListener('scroll',()=>{ const el=document.documentElement; const p=el.scrollTop/(el.scrollHeight-el.clientHeight||1); $('prog').style.width=(p*100)+'%'; $('hdr').classList.toggle('small', el.scrollTop>30); },{passive:true});
 
